@@ -32,7 +32,12 @@ public class expressaoRegularDeAssinaturaDeFuncoes {
     public String Valor = "(" + NumeroNegativos + "|" + NomeVariavel + "|" + Vetor + "|" + Atributo + "|" + ChamadaFuncao + ")";
     public String ExpressaoMatematica = Valor + "(" + Espacos + Manipuladores + Espacos + Valor + ")*";
 
+    //5- Expressao Email
+    public String TiposDeEmail = "(gmail\\.com|hotmail\\.com|icloud\\.com)";
+    public String Email = Letra + "(" + Letras + "|" + Numeros + "|" + Letras + Numeros + "|" + Numeros + Letras + ")" + "@" + TiposDeEmail;
 
+    //6- Expressao palavra que comeca e termina com A
+    public String comecaETerminaComA = "a" + Letras + "a";
 
     public void confere(String expressaoRegulares, String sentenca) {
         if (sentenca.matches(expressaoRegulares)) {
